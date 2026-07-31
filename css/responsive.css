@@ -1,0 +1,167 @@
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:900px){
+
+    /* Navbar */
+
+    .navbar{
+        padding:15px 25px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .hire-btn{
+        display:none;
+    }
+
+    /* Hero */
+
+    .line1{
+        font-size:34px;
+        margin-left:0;
+    }
+
+    .line2{
+        font-size:50px;
+    }
+
+    .line3{
+        font-size:34px;
+        margin-top:-20px;
+    }
+
+    .hero-content{
+        width:90%;
+    }
+
+    .desc{
+        font-size:16px;
+    }
+
+    .buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .btn{
+        width:100%;
+        padding:18px 38px;
+        font-size:16px;
+    }
+
+    /* About */
+
+    .about{
+        grid-template-columns:1fr;
+        gap:60px;
+        padding:90px 8%;
+        text-align:center;
+    }
+
+    .about-left{
+        order:1;
+    }
+
+    .about-right{
+        order:2;
+    }
+
+    .about-image{
+        max-width:360px;
+    }
+
+    .about-right h2{
+        font-size:38px;
+    }
+
+    .about-text{
+        margin:auto;
+        font-size:16px;
+        line-height:1.8;
+    }
+
+    .about-stats{
+        flex-direction:column;
+        gap:18px;
+    }
+
+    /* Portfolio */
+
+    .portfolio-grid{
+        grid-template-columns:1fr;
+    }
+
+    .portfolio-heading h2{
+        font-size:42px;
+    }
+
+    /* Services */
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .services-heading h2{
+        font-size:42px;
+    }
+
+    .service-card{
+        padding:35px;
+    }
+
+    /* Skills */
+
+    .skills-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .skills-heading h2{
+        font-size:42px;
+    }
+
+    /* Testimonials */
+
+    .testimonial-grid{
+        grid-template-columns:1fr;
+    }
+
+    .testimonials-heading h2{
+        font-size:42px;
+    }
+
+    /* Contact */
+
+    .contact{
+        grid-template-columns:1fr;
+        gap:70px;
+    }
+
+        .contact-left{
+        text-align:center;
+    }
+
+        .contact-desc{
+        margin:auto auto 45px;
+    }
+
+        .input-row{
+        grid-template-columns:1fr;
+    }
+
+        .form-card{
+        padding:30px;
+    }
+
+        .contact-left h2{
+        font-size:34px;
+    }
+
+        .contact-social{
+        justify-content:center;
+        flex-wrap:wrap;
+   }
+}

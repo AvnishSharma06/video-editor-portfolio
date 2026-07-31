@@ -1,0 +1,110 @@
+/* ===========================
+      TESTIMONIALS
+=========================== */
+
+.testimonials{
+
+    padding:120px 10%;
+    background:#080808;
+
+}
+
+.testimonials-heading{
+
+    text-align:center;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:70px;
+
+}
+
+.testimonials-heading h2{
+
+    font-size:60px;
+    margin:20px 0;
+
+}
+
+.testimonials-heading span{
+
+    color:#ff3131;
+
+}
+
+.testimonials-text{
+
+    color:#bdbdbd;
+    line-height:1.8;
+
+}
+
+.testimonial-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+.testimonial-card{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#ff3131;
+
+    box-shadow:0 20px 60px rgba(255,49,49,.18);
+
+}
+
+.testimonial-card img{
+
+    width:90px;
+    height:90px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin-bottom:20px;
+
+}
+
+.testimonial-card h3{
+
+    margin-bottom:8px;
+
+}
+
+.testimonial-card span{
+
+    color:#ff3131;
+
+    display:block;
+
+    margin-bottom:18px;
+
+}
+
+.testimonial-card p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+}
